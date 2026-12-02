@@ -40,13 +40,13 @@
     "deploy": "bunx @just-be/deploy"
   },
   "devDependencies": {
-    "@effect/language-service": "^0.83.1",
+    "@effect/language-service": "^0.87.5",
     "@types/bun": "latest",
-    "effect-solutions": "^0.5.2",
-    "typedoc": "^0.28.18",
+    "effect-solutions": "^0.5.3",
+    "typedoc": "^0.28.20",
     "typescript": "^5"
   },
   "dependencies": {
-    "effect": "4.1.5"
+    "effect": "4.2.0"
   }
 }
