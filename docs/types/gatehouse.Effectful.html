@@ -10,16 +10,18 @@
 <ul class="tsd-breadcrumb" aria-label="Breadcrumb">
 <li><a href="../modules/gatehouse.html">gatehouse</a></li>
 <li><a href="" aria-current="page">Effectful</a></li></ul>
-<h1>Type Alias Effectful&lt;T&gt;</h1></div>
-<div class="tsd-signature"><span class="tsd-kind-type-alias">Effectful</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#t">T</a> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">Effect.Effect</span><span class="tsd-signature-symbol">&lt;</span><a class="tsd-signature-type tsd-kind-type-parameter" href="#t">T</a><span class="tsd-signature-symbol">&gt;</span></div>
-<div class="tsd-comment tsd-typography"><p>A value that is either a plain boolean or an Effect that produces a boolean.</p>
+<h1>Type Alias Effectful&lt;T, R&gt;</h1></div>
+<div class="tsd-signature"><span class="tsd-kind-type-alias">Effectful</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#t">T</a> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">Effect.Effect</span><span class="tsd-signature-symbol">&lt;</span><a class="tsd-signature-type tsd-kind-type-parameter" href="#t">T</a><span class="tsd-signature-symbol">,</span> <span class="tsd-signature-type">never</span><span class="tsd-signature-symbol">,</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#r">R</a><span class="tsd-signature-symbol">&gt;</span></div>
+<div class="tsd-comment tsd-typography"><p>A value that is either a plain value or an Effect that produces it.
+<code>R</code> is the set of services the Effect requires (default <code>never</code>).</p>
 </div>
 <section class="tsd-panel">
 <h4>Type Parameters</h4>
 <ul class="tsd-type-parameter-list">
-<li><span id="t"><span class="tsd-kind-type-parameter">T</span></span></li></ul></section><aside class="tsd-sources">
+<li><span id="t"><span class="tsd-kind-type-parameter">T</span></span></li>
+<li><span id="r"><span class="tsd-kind-type-parameter">R</span> = <span class="tsd-signature-type">never</span></span></li></ul></section><aside class="tsd-sources">
 <ul>
-<li>Defined in src/gatehouse.ts:131</li></ul></aside></div>
+<li>Defined in src/gatehouse.ts:159</li></ul></aside></div>
 <div class="col-sidebar">
 <div class="page-menu">
 <div class="tsd-navigation settings">

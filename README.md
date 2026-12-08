@@ -113,4 +113,77 @@ const policy = combinePolicy(({ and, or, not }) =>
 // policy.name → "RbacPolicy & (AbacPolicy | !GuestPolicy)"
 ```
 
+## Policies that use services / sharing policies between client and server
+
+A condition can `yield*` an Effect service instead of taking every fact as an argument. The services a policy needs show up in its type, `Policy<Subject, Resource, Action, Context, R>`, and in the Effect that `checkPermissions` returns. Combinators carry the union of their children's services, so you provide them once, where you run the check.
+
+That lets one policy module run in two places. The server provides a Layer backed by the database; the browser provides one backed by data the page already loaded. Both get the same decision from the same code.
+
+```typescript
+// policies.ts — shared by server and client
+import { Context, Effect } from "effect";
+import { checkPermissions } from "gatehouse-effect";
+
+export class Relationships extends Context.Service<
+  Relationships,
+  {
+    readonly has: (args: {
+      subjectId: string;
+      resourceId: string;
+      relationship: string;
+    }) => Effect.Effect<boolean>;
+  }
+>()("app/Relationships") {}
+
+export const ownerPolicy = define.rebac("Owner", {
+  relationship: "owner",
+  resolver: ({ subject, resource }) =>
+    Effect.gen(function* () {
+      const relationships = yield* Relationships;
+      return yield* relationships.has({
+        subjectId: subject.id,
+        resourceId: resource.id,
+        relationship: "owner",
+      });
+    }),
+});
+// ownerPolicy: Policy<User, Document, Action, RequestContext, Relationships>
+
+export const canEdit = checkPermissions([ownerPolicy, rbacPolicy]);
+// canEdit(args): Effect<AccessGranted, AccessDenied | NoPoliciesError, Relationships>
+```
+
+```typescript
+// server.ts
+const RelationshipsLive = Layer.effect(
+  Relationships,
+  Effect.gen(function* () {
+    const db = yield* Database;
+    return Relationships.of({
+      has: ({ subjectId, resourceId, relationship }) =>
+        db.relationshipExists(subjectId, resourceId, relationship),
+    });
+  }),
+);
+
+canEdit(args).pipe(Effect.provide(RelationshipsLive));
+```
+
+```typescript
+// client.ts
+const RelationshipsPreloaded = (rows: ReadonlyArray<string>) =>
+  Layer.succeed(Relationships)({
+    has: ({ subjectId, resourceId, relationship }) =>
+      Effect.succeed(rows.includes(`${subjectId}:${relationship}:${resourceId}`)),
+  });
+
+canEdit(args).pipe(Effect.provide(RelationshipsPreloaded(window.__RELATIONSHIPS__)));
+```
+
+Forgetting to provide a service is a type error, the same as for any other Effect. Policies that use no services have `R = never`, exactly as before, and `Effectful<T, R = never>` still accepts plain values.
+
+`PolicyServices<P>` gives the services a policy (or a union of policies) needs. `define.combine` infers the services of the policy it builds; `combinePolicy` cannot infer its type arguments from the callback, so pass the services as the fifth argument: `combinePolicy<User, Document, Action, RequestContext, Relationships>(...)`.
+
+Conditions cannot fail: a service method used in a condition returns `Effect<boolean>` with no error type. Handle lookup failures inside the service (for example, deny when the lookup fails) so the only failure `checkPermissions` reports is `AccessDenied` or `NoPoliciesError`.
+
 For more examples covering ABAC, ReBAC, and advanced composition, see [usage_examples.md](usage_examples.md).

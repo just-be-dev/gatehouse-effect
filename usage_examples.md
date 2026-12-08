@@ -394,7 +394,7 @@ await Effect.runPromise(program2);
 
 **Explanation:**
 
-- `checkPermissions(policies)` returns a function `(args) => Effect<AccessGranted, AccessDenied | NoPoliciesError>`.
+- `checkPermissions(policies)` returns a function `(args) => Effect<AccessGranted, AccessDenied | NoPoliciesError, R>`, where `R` is the union of the services the policies need (`never` when they need none; see section 9).
 - On success, you get an `AccessGranted` with `policyType`, `reason`, and `trace`.
 - On failure, the error is `AccessDenied` (with `reason` and `trace`) or `NoPoliciesError`.
 - Use `Effect.catch` to bring the error into the success channel for pattern matching on `_tag`.
@@ -426,3 +426,61 @@ const accessResult = await Effect.runPromise(
 );
 // accessResult is AccessGranted | AccessDenied | NoPoliciesError
 ```
+
+## 9. Policies That Use Services
+
+Any predicate, resolver, or `when` condition can return an Effect that needs a service. The policy's type records the services, and you provide them when you run it. This is how one policy module serves both a server (database-backed Layer) and a browser (Layer backed by preloaded data).
+
+```typescript
+import { Context, Effect, Layer } from "effect";
+
+class CurrentUser extends Context.Service<CurrentUser, { readonly roles: ReadonlyArray<string> }>()(
+  "app/CurrentUser",
+) {}
+
+class Relationships extends Context.Service<
+  Relationships,
+  { readonly isMember: (userId: string, department: string) => Effect.Effect<boolean> }
+>()("app/Relationships") {}
+
+// Policy<User, Document, Action, Context, CurrentUser>
+const sessionRbac = define.rbac("Session RBAC", {
+  roles: { read: ["viewer", "editor"], write: ["editor"], delete: ["admin"] },
+  userRoles: () =>
+    Effect.gen(function* () {
+      const user = yield* CurrentUser;
+      return user.roles;
+    }),
+});
+
+// Policy<User, Document, Action, Context, Relationships>
+const departmentMember = define("Department member", {
+  action: "read",
+  when: ({ subject, resource }) =>
+    Effect.gen(function* () {
+      const relationships = yield* Relationships;
+      return yield* relationships.isMember(subject.id, resource.department);
+    }),
+});
+
+// Effect<AccessGranted, AccessDenied | NoPoliciesError, CurrentUser | Relationships>
+const check = checkPermissions([sessionRbac, departmentMember]);
+
+const layer = Layer.mergeAll(
+  Layer.succeed(CurrentUser)({ roles: ["viewer"] }),
+  Layer.succeed(Relationships)({
+    isMember: (userId, department) => Effect.succeed(userId === "u1" && department === "HR"),
+  }),
+);
+
+const result = await Effect.runPromise(
+  check({ subject, resource, action: "read", context }).pipe(Effect.provide(layer)),
+);
+```
+
+**Explanation:**
+
+- `anyPolicy`, `everyPolicy`, `invertPolicy`, `combinePolicy`, and `define.combine` require the union of their children's services.
+- Running the check without providing every service is a type error.
+- `PolicyServices<typeof policy>` names the services a policy needs.
+- Service calls inside conditions must not fail (`Effect<boolean>`, no error type); decide inside the service what a failed lookup means.
