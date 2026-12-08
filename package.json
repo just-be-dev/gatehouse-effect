@@ -8,7 +8,10 @@
     "policy",
     "typescript"
   ],
-  "homepage": "https://github.com/9Morello/gatehouse-ts",
+  "homepage": "https://github.com/just-be-dev/gatehouse-effect#readme",
+  "bugs": {
+    "url": "https://github.com/just-be-dev/gatehouse-effect/issues"
+  },
   "license": "Apache-2.0",
   "author": "Justin Bennett <oss@just-be.dev>",
   "contributors": [
@@ -16,20 +19,24 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/9Morello/gatehouse-ts.git"
+    "url": "git+https://github.com/just-be-dev/gatehouse-effect.git"
   },
   "files": [
-    "dist"
+    "dist",
+    "README.md",
+    "LICENSE"
   ],
   "type": "module",
   "main": "dist/gatehouse.js",
-  "module": "src/gatehouse.ts",
   "types": "dist/gatehouse.d.ts",
   "exports": {
     ".": {
       "types": "./dist/gatehouse.d.ts",
       "default": "./dist/gatehouse.js"
     }
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "scripts": {
     "build": "rm -rf dist && tsrs -p tsconfig.build.json",
@@ -41,20 +48,22 @@
     "test:watch": "vitest --watch",
     "docs": "typedoc",
     "deploy": "bunx @just-be/deploy",
-    "prepare": "effect-tsgo patch --tsrs --no-typescript"
-  },
-  "dependencies": {
-    "effect": "4.2.0"
+    "prepare": "effect-tsgo patch --tsrs --no-typescript",
+    "prepublishOnly": "bun run build"
   },
   "devDependencies": {
-    "@effect/tsgo": "0.73.4",
+    "@effect/tsgo": "0.74.4",
     "@effect/vitest": "4.2.0",
     "@mpsuesser/oxlint-plugin-effect": "0.6.0",
+    "effect": "4.2.0",
     "oxfmt": "0.80.0",
     "oxlint": "1.94.0",
-    "tsrs": "7.1.0-beta.tsrs4",
+    "tsrs": "7.1.0-beta.tsrs8",
     "typedoc": "0.28.20",
     "vitest": "5.1.1"
+  },
+  "peerDependencies": {
+    "effect": "^4.2.0"
   },
   "overrides": {
     "effect": "4.2.0"
