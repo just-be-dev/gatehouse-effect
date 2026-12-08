@@ -14,14 +14,14 @@
 <section class="tsd-panel tsd-comment">
 <div class="tsd-comment tsd-typography"><p>Represents a denied access evaluation (typed error in the Effect error channel).</p>
 </div></section>
-<section class="tsd-panel tsd-hierarchy" data-refl="15">
+<section class="tsd-panel tsd-hierarchy" data-refl="17">
 <h4>Hierarchy</h4>
 <ul class="tsd-hierarchy">
 <li class="tsd-hierarchy-item"><span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">_tag</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">&quot;AccessDenied&quot;</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">reason</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">trace</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span> <span class="tsd-signature-symbol">}</span> <span class="tsd-signature-symbol">&amp;</span> <span class="tsd-signature-type">YieldableError</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">this</span><span class="tsd-signature-symbol">&gt;</span>
 <ul class="tsd-hierarchy">
 <li class="tsd-hierarchy-item"><span class="tsd-hierarchy-target">AccessDenied</span></li></ul></li></ul></section><aside class="tsd-sources">
 <ul>
-<li>Defined in src/gatehouse.ts:89</li></ul></aside>
+<li>Defined in src/gatehouse.ts:85</li></ul></aside>
 <section class="tsd-panel-group tsd-index-group">
 <section class="tsd-panel tsd-index-panel">
 <details class="tsd-index-content tsd-accordion" open><summary class="tsd-accordion-summary tsd-index-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
@@ -97,7 +97,7 @@
 <ul class="tsd-parameter-list">
 <li><span><span class="tsd-signature-symbol">...</span><span class="tsd-kind-parameter">args</span>: <span class="tsd-signature-symbol">[</span><br/>    props<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">_tag</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">&quot;AccessDenied&quot;</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">reason</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">trace</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">,</span><br/>    options<span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">MakeOptions</span><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">]</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a href="" class="tsd-signature-type tsd-kind-class">AccessDenied</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).constructor</p>
@@ -109,7 +109,7 @@
 <section class="tsd-panel tsd-member tsd-is-inherited tsd-is-external">
 <h3 class="tsd-anchor-link" id="_tag"><code class="tsd-tag">Readonly</code><span>_<wbr/>tag</span><a href="#_tag" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">_tag</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">&quot;AccessDenied&quot;</span></div><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 })._tag</p>
@@ -118,7 +118,7 @@
 <section class="tsd-panel tsd-member tsd-is-inherited tsd-is-external">
 <h3 class="tsd-anchor-link" id="effecteffect"><code class="tsd-tag">Readonly</code><span>~effect/<wbr/>Effect</span><a href="#effecteffect" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">&quot;~effect/Effect&quot;</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Variance</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">never</span><span class="tsd-signature-symbol">,</span> <a href="" class="tsd-signature-type tsd-kind-class">AccessDenied</a><span class="tsd-signature-symbol">,</span> <span class="tsd-signature-type">never</span><span class="tsd-signature-symbol">&gt;</span></div><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).~effect/Effect</p>
@@ -136,7 +136,7 @@
 <div class="tsd-tag-since">
 <h4 class="tsd-anchor-link" id="since">Since<a href="#since" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h4><p>4.0.0</p>
 </div></div><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).~effect/ErrorReporter/attributes</p>
@@ -154,7 +154,7 @@
 <div class="tsd-tag-since">
 <h4 class="tsd-anchor-link" id="since-1">Since<a href="#since-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h4><p>4.0.0</p>
 </div></div><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).~effect/ErrorReporter/ignore</p>
@@ -172,7 +172,7 @@
 <div class="tsd-tag-since">
 <h4 class="tsd-anchor-link" id="since-2">Since<a href="#since-2" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h4><p>4.0.0</p>
 </div></div><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).~effect/ErrorReporter/severity</p>
@@ -181,7 +181,7 @@
 <section class="tsd-panel tsd-member tsd-is-inherited tsd-is-external">
 <h3 class="tsd-anchor-link" id="effectruntimeerrorexitcode"><code class="tsd-tag">Optional</code> <code class="tsd-tag">Readonly</code><span>~effect/<wbr/>Runtime/error<wbr/>Exit<wbr/>Code</span><a href="#effectruntimeerrorexitcode" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">&quot;~effect/Runtime/errorExitCode&quot;</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">number</span></div><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).~effect/Runtime/errorExitCode</p>
@@ -190,7 +190,7 @@
 <section class="tsd-panel tsd-member tsd-is-inherited tsd-is-external">
 <h3 class="tsd-anchor-link" id="effectruntimeerrorreported"><code class="tsd-tag">Optional</code> <code class="tsd-tag">Readonly</code><span>~effect/<wbr/>Runtime/error<wbr/>Reported</span><a href="#effectruntimeerrorreported" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">&quot;~effect/Runtime/errorReported&quot;</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">boolean</span></div><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).~effect/Runtime/errorReported</p>
@@ -199,61 +199,61 @@
 <section class="tsd-panel tsd-member tsd-is-inherited tsd-is-external">
 <h3 class="tsd-anchor-link" id="cause"><code class="tsd-tag">Optional</code><span>cause</span><a href="#cause" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">cause</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">unknown</span></div><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).cause</p>
 <ul>
-<li>Defined in node_modules/typescript/lib/lib.es2022.error.d.ts:26</li></ul></aside></section>
+<li>Defined in node_modules/typescript/lib/lib.es2022.error.d.ts:24</li></ul></aside></section>
 <section class="tsd-panel tsd-member tsd-is-inherited tsd-is-external">
 <h3 class="tsd-anchor-link" id="message"><span>message</span><a href="#message" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">message</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).message</p>
 <ul>
-<li>Defined in node_modules/typescript/lib/lib.es5.d.ts:1077</li></ul></aside></section>
+<li>Defined in node_modules/typescript/lib/lib.es5.d.ts:1075</li></ul></aside></section>
 <section class="tsd-panel tsd-member tsd-is-inherited tsd-is-external">
 <h3 class="tsd-anchor-link" id="name"><span>name</span><a href="#name" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">name</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).name</p>
 <ul>
-<li>Defined in node_modules/typescript/lib/lib.es5.d.ts:1076</li></ul></aside></section>
+<li>Defined in node_modules/typescript/lib/lib.es5.d.ts:1074</li></ul></aside></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="reason"><code class="tsd-tag">Readonly</code><span>reason</span><a href="#reason" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">reason</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = Schema.String</span></div><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).reason</p>
 <ul>
-<li>Defined in src/gatehouse.ts:90</li></ul></aside></section>
+<li>Defined in src/gatehouse.ts:86</li></ul></aside></section>
 <section class="tsd-panel tsd-member tsd-is-inherited tsd-is-external">
 <h3 class="tsd-anchor-link" id="stack"><code class="tsd-tag">Optional</code><span>stack</span><a href="#stack" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">stack</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).stack</p>
 <ul>
-<li>Defined in node_modules/typescript/lib/lib.es5.d.ts:1078</li></ul></aside></section>
+<li>Defined in node_modules/typescript/lib/lib.es5.d.ts:1076</li></ul></aside></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="trace"><code class="tsd-tag">Readonly</code><span>trace</span><a href="#trace" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">trace</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span><span class="tsd-signature-symbol"> = ...</span></div><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).trace</p>
 <ul>
-<li>Defined in src/gatehouse.ts:91</li></ul></aside></section>
+<li>Defined in src/gatehouse.ts:87</li></ul></aside></section>
 <section class="tsd-panel tsd-member tsd-is-inherited tsd-is-external">
 <h3 class="tsd-anchor-link" id="effectschemaschema"><code class="tsd-tag">Static</code> <code class="tsd-tag">Readonly</code><span>~effect/<wbr/>Schema/<wbr/>Schema</span><a href="#effectschemaschema" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">&quot;~effect/Schema/Schema&quot;</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">&quot;~effect/Schema/Schema&quot;</span></div><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).~effect/Schema/Schema</p>
@@ -262,7 +262,7 @@
 <section class="tsd-panel tsd-member tsd-is-inherited tsd-is-external">
 <h3 class="tsd-anchor-link" id="encodedmutability"><code class="tsd-tag">Static</code> <code class="tsd-tag">Readonly</code><span>~encoded.mutability</span><a href="#encodedmutability" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">&quot;~encoded.mutability&quot;</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">&quot;readonly&quot;</span></div><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).~encoded.mutability</p>
@@ -271,7 +271,7 @@
 <section class="tsd-panel tsd-member tsd-is-inherited tsd-is-external">
 <h3 class="tsd-anchor-link" id="encodedoptionality"><code class="tsd-tag">Static</code> <code class="tsd-tag">Readonly</code><span>~encoded.optionality</span><a href="#encodedoptionality" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">&quot;~encoded.optionality&quot;</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">&quot;required&quot;</span></div><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).~encoded.optionality</p>
@@ -280,7 +280,7 @@
 <section class="tsd-panel tsd-member tsd-is-inherited tsd-is-external">
 <h3 class="tsd-anchor-link" id="typeconstructordefault"><code class="tsd-tag">Static</code> <code class="tsd-tag">Readonly</code><span>~type.constructor.default</span><a href="#typeconstructordefault" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">&quot;~type.constructor.default&quot;</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">&quot;no-default&quot;</span></div><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).~type.constructor.default</p>
@@ -289,7 +289,7 @@
 <section class="tsd-panel tsd-member tsd-is-inherited tsd-is-external">
 <h3 class="tsd-anchor-link" id="typemake"><code class="tsd-tag">Static</code> <code class="tsd-tag">Readonly</code><span>~type.make</span><a href="#typemake" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">&quot;~type.make&quot;</span><span class="tsd-signature-symbol">:</span> <a href="" class="tsd-signature-type tsd-kind-class">AccessDenied</a></div><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).~type.make</p>
@@ -298,7 +298,7 @@
 <section class="tsd-panel tsd-member tsd-is-inherited tsd-is-external">
 <h3 class="tsd-anchor-link" id="typemakein"><code class="tsd-tag">Static</code> <code class="tsd-tag">Readonly</code><span>~type.make.in</span><a href="#typemakein" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">&quot;~type.make.in&quot;</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">_tag</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">&quot;AccessDenied&quot;</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">reason</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">trace</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span> <span class="tsd-signature-symbol">}</span></div><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).~type.make.in</p>
@@ -307,7 +307,7 @@
 <section class="tsd-panel tsd-member tsd-is-inherited tsd-is-external">
 <h3 class="tsd-anchor-link" id="typemutability"><code class="tsd-tag">Static</code> <code class="tsd-tag">Readonly</code><span>~type.mutability</span><a href="#typemutability" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">&quot;~type.mutability&quot;</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">&quot;readonly&quot;</span></div><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).~type.mutability</p>
@@ -316,7 +316,7 @@
 <section class="tsd-panel tsd-member tsd-is-inherited tsd-is-external">
 <h3 class="tsd-anchor-link" id="typeoptionality"><code class="tsd-tag">Static</code> <code class="tsd-tag">Readonly</code><span>~type.optionality</span><a href="#typeoptionality" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">&quot;~type.optionality&quot;</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">&quot;required&quot;</span></div><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).~type.optionality</p>
@@ -325,7 +325,7 @@
 <section class="tsd-panel tsd-member tsd-is-inherited tsd-is-external">
 <h3 class="tsd-anchor-link" id="typeparameters"><code class="tsd-tag">Static</code> <code class="tsd-tag">Readonly</code><span>~type.parameters</span><a href="#typeparameters" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">&quot;~type.parameters&quot;</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-keyword">readonly</span> <span class="tsd-signature-symbol">[</span><br/>    <span class="tsd-signature-type">TaggedStruct</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">&quot;AccessDenied&quot;</span><span class="tsd-signature-symbol">,</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">reason</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">String</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">trace</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">NullOr</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">Any</span><span class="tsd-signature-symbol">&gt;</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">]</span></div><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).~type.parameters</p>
@@ -334,7 +334,7 @@
 <section class="tsd-panel tsd-member tsd-is-inherited tsd-is-external">
 <h3 class="tsd-anchor-link" id="ast"><code class="tsd-tag">Static</code> <code class="tsd-tag">Readonly</code><span>ast</span><a href="#ast" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">ast</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Declaration</span></div><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).ast</p>
@@ -343,7 +343,7 @@
 <section class="tsd-panel tsd-member tsd-is-inherited tsd-is-external">
 <h3 class="tsd-anchor-link" id="decodingservices"><code class="tsd-tag">Static</code> <code class="tsd-tag">Readonly</code><span>Decoding<wbr/>Services</span><a href="#decodingservices" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">DecodingServices</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">never</span></div><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).DecodingServices</p>
@@ -352,7 +352,7 @@
 <section class="tsd-panel tsd-member tsd-is-inherited tsd-is-external">
 <h3 class="tsd-anchor-link" id="encoded"><code class="tsd-tag">Static</code> <code class="tsd-tag">Readonly</code><span>Encoded</span><a href="#encoded" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">Encoded</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">_tag</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">&quot;AccessDenied&quot;</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">reason</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">trace</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span> <span class="tsd-signature-symbol">}</span></div><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).Encoded</p>
@@ -361,7 +361,7 @@
 <section class="tsd-panel tsd-member tsd-is-inherited tsd-is-external">
 <h3 class="tsd-anchor-link" id="encodingservices"><code class="tsd-tag">Static</code> <code class="tsd-tag">Readonly</code><span>Encoding<wbr/>Services</span><a href="#encodingservices" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">EncodingServices</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">never</span></div><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).EncodingServices</p>
@@ -370,7 +370,7 @@
 <section class="tsd-panel tsd-member tsd-is-inherited tsd-is-external">
 <h3 class="tsd-anchor-link" id="fields"><code class="tsd-tag">Static</code> <code class="tsd-tag">Readonly</code><span>fields</span><a href="#fields" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">fields</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">_tag</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">tag</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">&quot;AccessDenied&quot;</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">reason</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">String</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">trace</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">NullOr</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">Any</span><span class="tsd-signature-symbol">&gt;</span> <span class="tsd-signature-symbol">}</span></div><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).fields</p>
@@ -379,7 +379,7 @@
 <section class="tsd-panel tsd-member tsd-is-inherited tsd-is-external">
 <h3 class="tsd-anchor-link" id="identifier"><code class="tsd-tag">Static</code> <code class="tsd-tag">Readonly</code><span>identifier</span><a href="#identifier" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">identifier</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).identifier</p>
@@ -388,7 +388,7 @@
 <section class="tsd-panel tsd-member tsd-is-inherited tsd-is-external">
 <h3 class="tsd-anchor-link" id="iso"><code class="tsd-tag">Static</code> <code class="tsd-tag">Readonly</code><span>Iso</span><a href="#iso" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">Iso</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">_tag</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">&quot;AccessDenied&quot;</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">reason</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">trace</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span> <span class="tsd-signature-symbol">}</span></div><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).Iso</p>
@@ -397,7 +397,7 @@
 <section class="tsd-panel tsd-member tsd-is-inherited tsd-is-external">
 <h3 class="tsd-anchor-link" id="rebuild"><code class="tsd-tag">Static</code><span>Rebuild</span><a href="#rebuild" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">Rebuild</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">decodeTo</span><span class="tsd-signature-symbol">&lt;</span><br/>    <span class="tsd-signature-type">declareConstructor</span><span class="tsd-signature-symbol">&lt;</span><br/>        <a href="" class="tsd-signature-type tsd-kind-class">AccessDenied</a><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">_tag</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">&quot;AccessDenied&quot;</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">reason</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">trace</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-signature-keyword">readonly</span> <span class="tsd-signature-symbol">[</span><br/>            <span class="tsd-signature-type">TaggedStruct</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">&quot;AccessDenied&quot;</span><span class="tsd-signature-symbol">,</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">reason</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">String</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">trace</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">NullOr</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">Any</span><span class="tsd-signature-symbol">&gt;</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">_tag</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">&quot;AccessDenied&quot;</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">reason</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">trace</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-type">TaggedStruct</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">&quot;AccessDenied&quot;</span><span class="tsd-signature-symbol">,</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">reason</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">String</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">trace</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">NullOr</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">Any</span><span class="tsd-signature-symbol">&gt;</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-type">never</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-type">never</span><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">&gt;</span></div><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).Rebuild</p>
@@ -410,7 +410,7 @@
 <div class="tsd-comment tsd-typography"><p><code>make</code>, <code>makeOption</code>, and <code>makeEffect</code> preserve an existing instance of
 this class. Use <code>new</code> when a distinct instance is required.</p>
 </div><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).Type</p>
@@ -426,7 +426,7 @@ this class. Use <code>new</code> when a distinct instance is required.</p>
 <div class="tsd-signature tsd-anchor-link" id="iterator-1"><span class="tsd-kind-call-signature">&quot;[iterator]&quot;</span><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">EffectIterator</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">Effect</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">never</span><span class="tsd-signature-symbol">,</span> <a href="" class="tsd-signature-type tsd-kind-class">AccessDenied</a><span class="tsd-signature-symbol">,</span> <span class="tsd-signature-type">never</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">&gt;</span><a href="#iterator-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">EffectIterator</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">Effect</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">never</span><span class="tsd-signature-symbol">,</span> <a href="" class="tsd-signature-type tsd-kind-class">AccessDenied</a><span class="tsd-signature-symbol">,</span> <span class="tsd-signature-type">never</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).[iterator]</p>
@@ -439,7 +439,7 @@ this class. Use <code>new</code> when a distinct instance is required.</p>
 <div class="tsd-signature tsd-anchor-link" id="nodeinspectsymbol-1"><span class="tsd-kind-call-signature">&quot;[NodeInspectSymbol]&quot;</span><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">unknown</span><a href="#nodeinspectsymbol-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">unknown</span></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).[NodeInspectSymbol]</p>
@@ -460,7 +460,7 @@ this class. Use <code>new</code> when a distinct instance is required.</p>
 <ul class="tsd-parameter-list">
 <li><span><span class="tsd-kind-parameter">this</span>: <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipea-22">A</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipea-22">A</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -480,7 +480,7 @@ this class. Use <code>new</code> when a distinct instance is required.</p>
 <li><span><span class="tsd-kind-parameter">this</span>: <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipea-23">A</a></span></li>
 <li><span><span class="tsd-kind-parameter">ab</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipea-23">A</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeb-21">B</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeb-21">B</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -502,7 +502,7 @@ this class. Use <code>new</code> when a distinct instance is required.</p>
 <li><span><span class="tsd-kind-parameter">ab</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipea-24">A</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeb-22">B</a></span></li>
 <li><span><span class="tsd-kind-parameter">bc</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeb-22">B</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipec-20">C</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipec-20">C</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -526,7 +526,7 @@ this class. Use <code>new</code> when a distinct instance is required.</p>
 <li><span><span class="tsd-kind-parameter">bc</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeb-23">B</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipec-21">C</a></span></li>
 <li><span><span class="tsd-kind-parameter">cd</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipec-21">C</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#piped-19">D</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#piped-19">D</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -552,7 +552,7 @@ this class. Use <code>new</code> when a distinct instance is required.</p>
 <li><span><span class="tsd-kind-parameter">cd</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipec-22">C</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#piped-20">D</a></span></li>
 <li><span><span class="tsd-kind-parameter">de</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#piped-20">D</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipee-18">E</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipee-18">E</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -580,7 +580,7 @@ this class. Use <code>new</code> when a distinct instance is required.</p>
 <li><span><span class="tsd-kind-parameter">de</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#piped-21">D</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipee-19">E</a></span></li>
 <li><span><span class="tsd-kind-parameter">ef</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipee-19">E</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipef-17">F</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipef-17">F</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -610,7 +610,7 @@ this class. Use <code>new</code> when a distinct instance is required.</p>
 <li><span><span class="tsd-kind-parameter">ef</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipee-20">E</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipef-18">F</a></span></li>
 <li><span><span class="tsd-kind-parameter">fg</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipef-18">F</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeg-16">G</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeg-16">G</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -642,7 +642,7 @@ this class. Use <code>new</code> when a distinct instance is required.</p>
 <li><span><span class="tsd-kind-parameter">fg</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipef-19">F</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeg-17">G</a></span></li>
 <li><span><span class="tsd-kind-parameter">gh</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeg-17">G</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeh-15">H</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeh-15">H</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -676,7 +676,7 @@ this class. Use <code>new</code> when a distinct instance is required.</p>
 <li><span><span class="tsd-kind-parameter">gh</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeg-18">G</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeh-16">H</a></span></li>
 <li><span><span class="tsd-kind-parameter">hi</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeh-16">H</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipei-14">I</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipei-14">I</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -712,7 +712,7 @@ this class. Use <code>new</code> when a distinct instance is required.</p>
 <li><span><span class="tsd-kind-parameter">hi</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeh-17">H</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipei-15">I</a></span></li>
 <li><span><span class="tsd-kind-parameter">ij</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipei-15">I</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipej-13">J</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipej-13">J</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -750,7 +750,7 @@ this class. Use <code>new</code> when a distinct instance is required.</p>
 <li><span><span class="tsd-kind-parameter">ij</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipei-16">I</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipej-14">J</a></span></li>
 <li><span><span class="tsd-kind-parameter">jk</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipej-14">J</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipek-12">K</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipek-12">K</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -790,7 +790,7 @@ this class. Use <code>new</code> when a distinct instance is required.</p>
 <li><span><span class="tsd-kind-parameter">jk</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipej-15">J</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipek-13">K</a></span></li>
 <li><span><span class="tsd-kind-parameter">kl</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipek-13">K</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipel-11">L</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipel-11">L</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -832,7 +832,7 @@ this class. Use <code>new</code> when a distinct instance is required.</p>
 <li><span><span class="tsd-kind-parameter">kl</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipek-14">K</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipel-12">L</a></span></li>
 <li><span><span class="tsd-kind-parameter">lm</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipel-12">L</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipem-10">M</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipem-10">M</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -876,7 +876,7 @@ this class. Use <code>new</code> when a distinct instance is required.</p>
 <li><span><span class="tsd-kind-parameter">lm</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipel-13">L</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipem-11">M</a></span></li>
 <li><span><span class="tsd-kind-parameter">mn</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipem-11">M</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipen-9">N</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipen-9">N</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -922,7 +922,7 @@ this class. Use <code>new</code> when a distinct instance is required.</p>
 <li><span><span class="tsd-kind-parameter">mn</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipem-12">M</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipen-10">N</a></span></li>
 <li><span><span class="tsd-kind-parameter">no</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipen-10">N</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeo-8">O</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeo-8">O</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -970,7 +970,7 @@ this class. Use <code>new</code> when a distinct instance is required.</p>
 <li><span><span class="tsd-kind-parameter">no</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipen-11">N</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeo-9">O</a></span></li>
 <li><span><span class="tsd-kind-parameter">op</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeo-9">O</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipep-7">P</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipep-7">P</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -1020,7 +1020,7 @@ this class. Use <code>new</code> when a distinct instance is required.</p>
 <li><span><span class="tsd-kind-parameter">op</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeo-10">O</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipep-8">P</a></span></li>
 <li><span><span class="tsd-kind-parameter">pq</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipep-8">P</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeq-6">Q</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeq-6">Q</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -1072,7 +1072,7 @@ this class. Use <code>new</code> when a distinct instance is required.</p>
 <li><span><span class="tsd-kind-parameter">pq</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipep-9">P</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeq-7">Q</a></span></li>
 <li><span><span class="tsd-kind-parameter">qr</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeq-7">Q</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#piper-5">R</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#piper-5">R</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -1126,7 +1126,7 @@ this class. Use <code>new</code> when a distinct instance is required.</p>
 <li><span><span class="tsd-kind-parameter">qr</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeq-8">Q</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#piper-6">R</a></span></li>
 <li><span><span class="tsd-kind-parameter">rs</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#piper-6">R</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipes-4">S</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipes-4">S</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -1182,7 +1182,7 @@ this class. Use <code>new</code> when a distinct instance is required.</p>
 <li><span><span class="tsd-kind-parameter">rs</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#piper-7">R</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipes-5">S</a></span></li>
 <li><span><span class="tsd-kind-parameter">st</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipes-5">S</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipet-3">T</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipet-3">T</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -1240,7 +1240,7 @@ this class. Use <code>new</code> when a distinct instance is required.</p>
 <li><span><span class="tsd-kind-parameter">st</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipes-6">S</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipet-4">T</a></span></li>
 <li><span><span class="tsd-kind-parameter">tu</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipet-4">T</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeu-2">U</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeu-2">U</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -1298,7 +1298,7 @@ this class. Use <code>new</code> when a distinct instance is required.</p>
 <li><span><span class="tsd-kind-parameter">st</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipes-7">S</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipet-5">T</a></span></li>
 <li><span><span class="tsd-kind-parameter">tu</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipet-5">T</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeu-3">U</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeu-3">U</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -1311,7 +1311,7 @@ this class. Use <code>new</code> when a distinct instance is required.</p>
 <div class="tsd-signature tsd-anchor-link" id="tojson-1"><span class="tsd-kind-call-signature">toJSON</span><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">unknown</span><a href="#tojson-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">unknown</span></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).toJSON</p>
@@ -1324,7 +1324,7 @@ this class. Use <code>new</code> when a distinct instance is required.</p>
 <div class="tsd-signature tsd-anchor-link" id="tostring-1"><span class="tsd-kind-call-signature">toString</span><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><a href="#tostring-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">string</span></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).toString</p>
@@ -1341,7 +1341,7 @@ this class. Use <code>new</code> when a distinct instance is required.</p>
 <ul class="tsd-parameter-list">
 <li><span><span class="tsd-kind-parameter">annotations</span>: <span class="tsd-signature-type">Bottom</span><span class="tsd-signature-symbol">&lt;</span><br/>    <a href="" class="tsd-signature-type tsd-kind-class">AccessDenied</a><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-keyword">readonly</span> <span class="tsd-signature-symbol">[</span><br/>        <span class="tsd-signature-type">TaggedStruct</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">&quot;AccessDenied&quot;</span><span class="tsd-signature-symbol">,</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">reason</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">String</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">trace</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">NullOr</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">Any</span><span class="tsd-signature-symbol">&gt;</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">&gt;</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">decodeTo</span><span class="tsd-signature-symbol">&lt;</span><br/>    <span class="tsd-signature-type">declareConstructor</span><span class="tsd-signature-symbol">&lt;</span><br/>        <a href="" class="tsd-signature-type tsd-kind-class">AccessDenied</a><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">_tag</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">&quot;AccessDenied&quot;</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">reason</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">trace</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-signature-keyword">readonly</span> <span class="tsd-signature-symbol">[</span><br/>            <span class="tsd-signature-type">TaggedStruct</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">&quot;AccessDenied&quot;</span><span class="tsd-signature-symbol">,</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">reason</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">String</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">trace</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">NullOr</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">Any</span><span class="tsd-signature-symbol">&gt;</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">_tag</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">&quot;AccessDenied&quot;</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">reason</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">trace</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-type">TaggedStruct</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">&quot;AccessDenied&quot;</span><span class="tsd-signature-symbol">,</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">reason</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">String</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">trace</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">NullOr</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">Any</span><span class="tsd-signature-symbol">&gt;</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-type">never</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-type">never</span><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).annotate</p>
@@ -1358,7 +1358,7 @@ this class. Use <code>new</code> when a distinct instance is required.</p>
 <ul class="tsd-parameter-list">
 <li><span><span class="tsd-kind-parameter">annotations</span>: <span class="tsd-signature-type">Key</span><span class="tsd-signature-symbol">&lt;</span><a href="" class="tsd-signature-type tsd-kind-class">AccessDenied</a><span class="tsd-signature-symbol">&gt;</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">decodeTo</span><span class="tsd-signature-symbol">&lt;</span><br/>    <span class="tsd-signature-type">declareConstructor</span><span class="tsd-signature-symbol">&lt;</span><br/>        <a href="" class="tsd-signature-type tsd-kind-class">AccessDenied</a><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">_tag</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">&quot;AccessDenied&quot;</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">reason</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">trace</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-signature-keyword">readonly</span> <span class="tsd-signature-symbol">[</span><br/>            <span class="tsd-signature-type">TaggedStruct</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">&quot;AccessDenied&quot;</span><span class="tsd-signature-symbol">,</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">reason</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">String</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">trace</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">NullOr</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">Any</span><span class="tsd-signature-symbol">&gt;</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">_tag</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">&quot;AccessDenied&quot;</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">reason</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">trace</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-type">TaggedStruct</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">&quot;AccessDenied&quot;</span><span class="tsd-signature-symbol">,</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">reason</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">String</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">trace</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">NullOr</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">Any</span><span class="tsd-signature-symbol">&gt;</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-type">never</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-type">never</span><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).annotateKey</p>
@@ -1375,7 +1375,7 @@ this class. Use <code>new</code> when a distinct instance is required.</p>
 <ul class="tsd-parameter-list">
 <li><span><span class="tsd-signature-symbol">...</span><span class="tsd-kind-parameter">checks</span>: <span class="tsd-signature-keyword">readonly</span> <span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">Check</span><span class="tsd-signature-symbol">&lt;</span><a href="" class="tsd-signature-type tsd-kind-class">AccessDenied</a><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span> <span class="tsd-signature-type">Check</span><span class="tsd-signature-symbol">&lt;</span><a href="" class="tsd-signature-type tsd-kind-class">AccessDenied</a><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">]</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">decodeTo</span><span class="tsd-signature-symbol">&lt;</span><br/>    <span class="tsd-signature-type">declareConstructor</span><span class="tsd-signature-symbol">&lt;</span><br/>        <a href="" class="tsd-signature-type tsd-kind-class">AccessDenied</a><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">_tag</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">&quot;AccessDenied&quot;</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">reason</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">trace</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-signature-keyword">readonly</span> <span class="tsd-signature-symbol">[</span><br/>            <span class="tsd-signature-type">TaggedStruct</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">&quot;AccessDenied&quot;</span><span class="tsd-signature-symbol">,</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">reason</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">String</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">trace</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">NullOr</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">Any</span><span class="tsd-signature-symbol">&gt;</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">_tag</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">&quot;AccessDenied&quot;</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">reason</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">trace</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-type">TaggedStruct</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">&quot;AccessDenied&quot;</span><span class="tsd-signature-symbol">,</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">reason</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">String</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">trace</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">NullOr</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">Any</span><span class="tsd-signature-symbol">&gt;</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-type">never</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-type">never</span><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).check</p>
@@ -1415,7 +1415,7 @@ such as <code>isMaxProperties</code> count inherited fields too.</p>
 <ul class="tsd-parameter-list">
 <li><span><span class="tsd-kind-parameter">identifier</span>: <span class="tsd-signature-type">string</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-symbol">{</span><br/>    <span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type tsd-kind-type-parameter">NewFields</span> <span class="tsd-signature-keyword">extends</span> <span class="tsd-signature-type">Fields</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">(</span><br/>        <span class="tsd-kind-parameter">fields</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type tsd-kind-type-parameter">NewFields</span><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-kind-parameter">annotations</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">Declaration</span><span class="tsd-signature-symbol">&lt;</span><br/>            <a class="tsd-signature-type tsd-kind-type-parameter" href="#extendextended">Extended</a><span class="tsd-signature-symbol">,</span><br/>            <span class="tsd-signature-keyword">readonly</span> <span class="tsd-signature-symbol">[</span><br/>                <span class="tsd-signature-type">Struct</span><span class="tsd-signature-symbol">&lt;</span><br/>                    <span class="tsd-signature-symbol">{</span><br/>                        <span class="tsd-signature-symbol">[</span><span class="tsd-kind-type-parameter">K</span> <span class="tsd-signature-keyword">in</span> <span class="tsd-signature-type">string</span><br/>                        <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">number</span><br/>                        <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">symbol</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span><br/>                            <span class="tsd-signature-symbol">[</span><span class="tsd-kind-type-parameter">K</span> <span class="tsd-signature-keyword">in</span> <span class="tsd-signature-type">string</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">number</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">symbol</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">:</span> (<br/>                                ((...) <span class="tsd-signature-symbol">&amp;</span> (...)) <span class="tsd-signature-keyword">extends</span> <span class="tsd-signature-type">never</span> <span class="tsd-signature-symbol">?</span> (...) <span class="tsd-signature-symbol">&amp;</span> (...) <span class="tsd-signature-symbol">:</span> (...) <span class="tsd-signature-symbol">&amp;</span> (...)<br/>                            )<span class="tsd-signature-symbol">[</span><span class="tsd-signature-type tsd-kind-type-parameter">K</span><span class="tsd-signature-symbol">]</span><br/>                        <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type tsd-kind-type-parameter">K</span><span class="tsd-signature-symbol">]</span><br/>                    <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">,</span><br/>                <span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span><br/>            <span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">[</span><a class="tsd-signature-type tsd-kind-type-parameter" href="#extendextended">Extended</a><span class="tsd-signature-symbol">]</span> <span class="tsd-signature-keyword">extends</span> <span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">never</span><span class="tsd-signature-symbol">]</span><br/>        <span class="tsd-signature-symbol">?</span> <span class="tsd-signature-type">&quot;Missing `Self` generic - use `class Self extends Base.extend&lt;Self&gt;(...)`&quot;</span><br/>        <span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">InheritStaticMembers</span><span class="tsd-signature-symbol">&lt;</span><br/>            <span class="tsd-signature-type">Class</span><span class="tsd-signature-symbol">&lt;</span><br/>                <a class="tsd-signature-type tsd-kind-type-parameter" href="#extendextended">Extended</a><span class="tsd-signature-symbol">,</span><br/>                <span class="tsd-signature-type">Struct</span><span class="tsd-signature-symbol">&lt;</span><br/>                    <span class="tsd-signature-symbol">{</span><br/>                        <span class="tsd-signature-symbol">[</span><span class="tsd-kind-type-parameter">K</span> <span class="tsd-signature-keyword">in</span> <span class="tsd-signature-type">string</span><br/>                        <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">number</span><br/>                        <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">symbol</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span><br/>                            <span class="tsd-signature-symbol">[</span><span class="tsd-kind-type-parameter">K</span> <span class="tsd-signature-keyword">in</span> <span class="tsd-signature-type">string</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">number</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">symbol</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">:</span> (<br/>                                ((...) <span class="tsd-signature-symbol">&amp;</span> (...)) <span class="tsd-signature-keyword">extends</span> <span class="tsd-signature-type">never</span> <span class="tsd-signature-symbol">?</span> (...) <span class="tsd-signature-symbol">&amp;</span> (...) <span class="tsd-signature-symbol">:</span> (...) <span class="tsd-signature-symbol">&amp;</span> (...)<br/>                            )<span class="tsd-signature-symbol">[</span><span class="tsd-signature-type tsd-kind-type-parameter">K</span><span class="tsd-signature-symbol">]</span><br/>                        <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type tsd-kind-type-parameter">K</span><span class="tsd-signature-symbol">]</span><br/>                    <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">,</span><br/>                <span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span><br/>                <a href="" class="tsd-signature-type tsd-kind-class">AccessDenied</a> <span class="tsd-signature-symbol">&amp;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#extendbrand">Brand</a><span class="tsd-signature-symbol">,</span><br/>            <span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span><br/>            <a class="tsd-signature-type tsd-kind-type-parameter" href="#extendstatic">Static</a><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">;</span><br/>    <span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type tsd-kind-type-parameter">Extension</span> <span class="tsd-signature-keyword">extends</span> <span class="tsd-signature-type">Struct</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">Fields</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">(</span><br/>        <span class="tsd-kind-parameter">schema</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type tsd-kind-type-parameter">Extension</span><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-kind-parameter">annotations</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">Declaration</span><span class="tsd-signature-symbol">&lt;</span><br/>            <a class="tsd-signature-type tsd-kind-type-parameter" href="#extendextended">Extended</a><span class="tsd-signature-symbol">,</span><br/>            <span class="tsd-signature-keyword">readonly</span> <span class="tsd-signature-symbol">[</span><br/>                <span class="tsd-signature-type">Struct</span><span class="tsd-signature-symbol">&lt;</span><br/>                    <span class="tsd-signature-symbol">{</span><br/>                        <span class="tsd-signature-symbol">[</span><span class="tsd-kind-type-parameter">K</span> <span class="tsd-signature-keyword">in</span> <span class="tsd-signature-type">string</span><br/>                        <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">number</span><br/>                        <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">symbol</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span><br/>                            <span class="tsd-signature-symbol">[</span><span class="tsd-kind-type-parameter">K</span> <span class="tsd-signature-keyword">in</span> <span class="tsd-signature-type">string</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">number</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">symbol</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">:</span> (<br/>                                ((...) <span class="tsd-signature-symbol">&amp;</span> (...)) <span class="tsd-signature-keyword">extends</span> <span class="tsd-signature-type">never</span> <span class="tsd-signature-symbol">?</span> (...) <span class="tsd-signature-symbol">&amp;</span> (...) <span class="tsd-signature-symbol">:</span> (...) <span class="tsd-signature-symbol">&amp;</span> (...)<br/>                            )<span class="tsd-signature-symbol">[</span><span class="tsd-signature-type tsd-kind-type-parameter">K</span><span class="tsd-signature-symbol">]</span><br/>                        <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type tsd-kind-type-parameter">K</span><span class="tsd-signature-symbol">]</span><br/>                    <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">,</span><br/>                <span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span><br/>            <span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">[</span><a class="tsd-signature-type tsd-kind-type-parameter" href="#extendextended">Extended</a><span class="tsd-signature-symbol">]</span> <span class="tsd-signature-keyword">extends</span> <span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">never</span><span class="tsd-signature-symbol">]</span><br/>        <span class="tsd-signature-symbol">?</span> <span class="tsd-signature-type">&quot;Missing `Self` generic - use `class Self extends Base.extend&lt;Self&gt;(...)`&quot;</span><br/>        <span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">InheritStaticMembers</span><span class="tsd-signature-symbol">&lt;</span><br/>            <span class="tsd-signature-type">Class</span><span class="tsd-signature-symbol">&lt;</span><br/>                <a class="tsd-signature-type tsd-kind-type-parameter" href="#extendextended">Extended</a><span class="tsd-signature-symbol">,</span><br/>                <span class="tsd-signature-type">Struct</span><span class="tsd-signature-symbol">&lt;</span><br/>                    <span class="tsd-signature-symbol">{</span><br/>                        <span class="tsd-signature-symbol">[</span><span class="tsd-kind-type-parameter">K</span> <span class="tsd-signature-keyword">in</span> <span class="tsd-signature-type">string</span><br/>                        <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">number</span><br/>                        <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">symbol</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span><br/>                            <span class="tsd-signature-symbol">[</span><span class="tsd-kind-type-parameter">K</span> <span class="tsd-signature-keyword">in</span> <span class="tsd-signature-type">string</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">number</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">symbol</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">:</span> (<br/>                                ((...) <span class="tsd-signature-symbol">&amp;</span> (...)) <span class="tsd-signature-keyword">extends</span> <span class="tsd-signature-type">never</span> <span class="tsd-signature-symbol">?</span> (...) <span class="tsd-signature-symbol">&amp;</span> (...) <span class="tsd-signature-symbol">:</span> (...) <span class="tsd-signature-symbol">&amp;</span> (...)<br/>                            )<span class="tsd-signature-symbol">[</span><span class="tsd-signature-type tsd-kind-type-parameter">K</span><span class="tsd-signature-symbol">]</span><br/>                        <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type tsd-kind-type-parameter">K</span><span class="tsd-signature-symbol">]</span><br/>                    <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">,</span><br/>                <span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span><br/>                <a href="" class="tsd-signature-type tsd-kind-class">AccessDenied</a> <span class="tsd-signature-symbol">&amp;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#extendbrand">Brand</a><span class="tsd-signature-symbol">,</span><br/>            <span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span><br/>            <a class="tsd-signature-type tsd-kind-type-parameter" href="#extendstatic">Static</a><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">;</span><br/><span class="tsd-signature-symbol">}</span></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).extend</p>
@@ -1455,7 +1455,7 @@ throw with the underlying <code>Cause</code> attached instead.</p>
 <li>BottomWithoutNew.makeEffect — construct through <code>Effect</code> when validation failure should stay in the error channel</li>
 </ul>
 </div></div><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).make</p>
@@ -1497,7 +1497,7 @@ when a wrapped error is needed at the application boundary.</p>
 <li>BottomWithoutNew.makeOption — construct synchronously and discard validation details</li>
 </ul>
 </div></div><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).makeEffect</p>
@@ -1535,7 +1535,7 @@ instead.</p>
 <li>BottomWithoutNew.makeEffect — construct through <code>Effect</code> when validation details should stay in the error channel</li>
 </ul>
 </div></div><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).makeOption</p>
@@ -1572,7 +1572,7 @@ after the transformation.</p>
 <li><span><span class="tsd-kind-parameter">f</span>: <span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">fields</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span><br/>        <span class="tsd-kind-property">_tag</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">tag</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">&quot;AccessDenied&quot;</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">;</span><br/>        <span class="tsd-kind-property">reason</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">String</span><span class="tsd-signature-symbol">;</span><br/>        <span class="tsd-kind-property">trace</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">NullOr</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">Any</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">;</span><br/>    <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#mapfieldsto">To</a></span></li>
 <li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">options</span>: <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">unsafePreserveChecks</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">boolean</span> <span class="tsd-signature-symbol">}</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Struct</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-symbol">{</span> <span class="tsd-signature-symbol">[</span><span class="tsd-kind-type-parameter">K</span> <span class="tsd-signature-keyword">in</span> <span class="tsd-signature-type">string</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">number</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">symbol</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Readonly</span><span class="tsd-signature-symbol">&lt;</span><a class="tsd-signature-type tsd-kind-type-parameter" href="#mapfieldsto">To</a><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type tsd-kind-type-parameter">K</span><span class="tsd-signature-symbol">]</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).mapFields</p>
@@ -1593,7 +1593,7 @@ after the transformation.</p>
 <ul class="tsd-parameter-list">
 <li><span><span class="tsd-kind-parameter">this</span>: <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipea-22">A</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipea-22">A</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -1613,7 +1613,7 @@ after the transformation.</p>
 <li><span><span class="tsd-kind-parameter">this</span>: <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipea-23">A</a></span></li>
 <li><span><span class="tsd-kind-parameter">ab</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipea-23">A</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeb-21">B</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeb-21">B</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -1635,7 +1635,7 @@ after the transformation.</p>
 <li><span><span class="tsd-kind-parameter">ab</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipea-24">A</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeb-22">B</a></span></li>
 <li><span><span class="tsd-kind-parameter">bc</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeb-22">B</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipec-20">C</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipec-20">C</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -1659,7 +1659,7 @@ after the transformation.</p>
 <li><span><span class="tsd-kind-parameter">bc</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeb-23">B</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipec-21">C</a></span></li>
 <li><span><span class="tsd-kind-parameter">cd</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipec-21">C</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#piped-19">D</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#piped-19">D</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -1685,7 +1685,7 @@ after the transformation.</p>
 <li><span><span class="tsd-kind-parameter">cd</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipec-22">C</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#piped-20">D</a></span></li>
 <li><span><span class="tsd-kind-parameter">de</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#piped-20">D</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipee-18">E</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipee-18">E</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -1713,7 +1713,7 @@ after the transformation.</p>
 <li><span><span class="tsd-kind-parameter">de</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#piped-21">D</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipee-19">E</a></span></li>
 <li><span><span class="tsd-kind-parameter">ef</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipee-19">E</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipef-17">F</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipef-17">F</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -1743,7 +1743,7 @@ after the transformation.</p>
 <li><span><span class="tsd-kind-parameter">ef</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipee-20">E</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipef-18">F</a></span></li>
 <li><span><span class="tsd-kind-parameter">fg</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipef-18">F</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeg-16">G</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeg-16">G</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -1775,7 +1775,7 @@ after the transformation.</p>
 <li><span><span class="tsd-kind-parameter">fg</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipef-19">F</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeg-17">G</a></span></li>
 <li><span><span class="tsd-kind-parameter">gh</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeg-17">G</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeh-15">H</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeh-15">H</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -1809,7 +1809,7 @@ after the transformation.</p>
 <li><span><span class="tsd-kind-parameter">gh</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeg-18">G</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeh-16">H</a></span></li>
 <li><span><span class="tsd-kind-parameter">hi</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeh-16">H</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipei-14">I</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipei-14">I</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -1845,7 +1845,7 @@ after the transformation.</p>
 <li><span><span class="tsd-kind-parameter">hi</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeh-17">H</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipei-15">I</a></span></li>
 <li><span><span class="tsd-kind-parameter">ij</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipei-15">I</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipej-13">J</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipej-13">J</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -1883,7 +1883,7 @@ after the transformation.</p>
 <li><span><span class="tsd-kind-parameter">ij</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipei-16">I</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipej-14">J</a></span></li>
 <li><span><span class="tsd-kind-parameter">jk</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipej-14">J</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipek-12">K</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipek-12">K</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -1923,7 +1923,7 @@ after the transformation.</p>
 <li><span><span class="tsd-kind-parameter">jk</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipej-15">J</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipek-13">K</a></span></li>
 <li><span><span class="tsd-kind-parameter">kl</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipek-13">K</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipel-11">L</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipel-11">L</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -1965,7 +1965,7 @@ after the transformation.</p>
 <li><span><span class="tsd-kind-parameter">kl</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipek-14">K</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipel-12">L</a></span></li>
 <li><span><span class="tsd-kind-parameter">lm</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipel-12">L</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipem-10">M</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipem-10">M</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -2009,7 +2009,7 @@ after the transformation.</p>
 <li><span><span class="tsd-kind-parameter">lm</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipel-13">L</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipem-11">M</a></span></li>
 <li><span><span class="tsd-kind-parameter">mn</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipem-11">M</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipen-9">N</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipen-9">N</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -2055,7 +2055,7 @@ after the transformation.</p>
 <li><span><span class="tsd-kind-parameter">mn</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipem-12">M</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipen-10">N</a></span></li>
 <li><span><span class="tsd-kind-parameter">no</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipen-10">N</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeo-8">O</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeo-8">O</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -2103,7 +2103,7 @@ after the transformation.</p>
 <li><span><span class="tsd-kind-parameter">no</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipen-11">N</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeo-9">O</a></span></li>
 <li><span><span class="tsd-kind-parameter">op</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeo-9">O</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipep-7">P</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipep-7">P</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -2153,7 +2153,7 @@ after the transformation.</p>
 <li><span><span class="tsd-kind-parameter">op</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeo-10">O</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipep-8">P</a></span></li>
 <li><span><span class="tsd-kind-parameter">pq</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipep-8">P</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeq-6">Q</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeq-6">Q</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -2205,7 +2205,7 @@ after the transformation.</p>
 <li><span><span class="tsd-kind-parameter">pq</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipep-9">P</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeq-7">Q</a></span></li>
 <li><span><span class="tsd-kind-parameter">qr</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeq-7">Q</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#piper-5">R</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#piper-5">R</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -2259,7 +2259,7 @@ after the transformation.</p>
 <li><span><span class="tsd-kind-parameter">qr</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeq-8">Q</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#piper-6">R</a></span></li>
 <li><span><span class="tsd-kind-parameter">rs</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#piper-6">R</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipes-4">S</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipes-4">S</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -2315,7 +2315,7 @@ after the transformation.</p>
 <li><span><span class="tsd-kind-parameter">rs</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#piper-7">R</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipes-5">S</a></span></li>
 <li><span><span class="tsd-kind-parameter">st</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipes-5">S</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipet-3">T</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipet-3">T</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -2373,7 +2373,7 @@ after the transformation.</p>
 <li><span><span class="tsd-kind-parameter">st</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipes-6">S</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipet-4">T</a></span></li>
 <li><span><span class="tsd-kind-parameter">tu</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipet-4">T</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeu-2">U</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeu-2">U</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -2431,7 +2431,7 @@ after the transformation.</p>
 <li><span><span class="tsd-kind-parameter">st</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipes-7">S</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipet-5">T</a></span></li>
 <li><span><span class="tsd-kind-parameter">tu</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">_</span><span class="tsd-signature-symbol">:</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipet-5">T</a><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeu-3">U</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="#pipeu-3">U</a></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).pipe</p>
@@ -2448,7 +2448,7 @@ after the transformation.</p>
 <ul class="tsd-parameter-list">
 <li><span><span class="tsd-kind-parameter">ast</span>: <span class="tsd-signature-type">Declaration</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">decodeTo</span><span class="tsd-signature-symbol">&lt;</span><br/>    <span class="tsd-signature-type">declareConstructor</span><span class="tsd-signature-symbol">&lt;</span><br/>        <a href="" class="tsd-signature-type tsd-kind-class">AccessDenied</a><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">_tag</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">&quot;AccessDenied&quot;</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">reason</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">trace</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-signature-keyword">readonly</span> <span class="tsd-signature-symbol">[</span><br/>            <span class="tsd-signature-type">TaggedStruct</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">&quot;AccessDenied&quot;</span><span class="tsd-signature-symbol">,</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">reason</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">String</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">trace</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">NullOr</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">Any</span><span class="tsd-signature-symbol">&gt;</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">_tag</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">&quot;AccessDenied&quot;</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">reason</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">trace</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-type">TaggedStruct</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">&quot;AccessDenied&quot;</span><span class="tsd-signature-symbol">,</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">reason</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">String</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">trace</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">NullOr</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">Any</span><span class="tsd-signature-symbol">&gt;</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-type">never</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-type">never</span><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
-<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&#39;AccessDenied&#39;, {
+<p>Inherited from Schema.TaggedError&lt;AccessDenied&gt;()(&quot;AccessDenied&quot;, {
   reason: Schema.String,
   trace: Schema.NullOr(Schema.Any),
 }).rebuild</p>

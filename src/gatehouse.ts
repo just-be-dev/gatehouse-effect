@@ -119,44 +119,68 @@ function getDisplayTrace(result: AccessGranted | AccessDenied | NoPoliciesError)
 
 /**
  * A policy evaluates access for a given subject, resource, action, and context.
+ *
+ * `R` is the set of Effect services the policy needs (for example a
+ * `Relationships` service backed by a database on the server and by preloaded
+ * data in the browser). It defaults to `never`: a policy that needs no services.
  */
-interface Policy<Subject, Resource, Action, Context> {
+interface Policy<Subject, Resource, Action, Context, R = never> {
   readonly name: string;
   readonly evaluateAccess: (args: {
     subject: Subject;
     resource: Resource;
     action: Action;
     context: Context;
-  }) => Effect.Effect<PolicyEvalResult>;
+  }) => Effect.Effect<PolicyEvalResult, never, R>;
 }
 
 /**
- * A value that is either a plain boolean or an Effect that produces a boolean.
+ * The services required by a policy, or by a union of policies.
+ *
+ * @example
+ * ```ts
+ * type Needs = PolicyServices<typeof ownerPolicy | typeof adminPolicy>; // Relationships | CurrentUser
+ * ```
  */
-export type Effectful<T> = T | Effect.Effect<T>;
+type PolicyServices<P> = P extends Policy<never, never, never, never, infer R> ? R : never;
+
+/**
+ * A list of policies whose services are collected into `P`. The second member
+ * of the intersection lets TypeScript infer the subject, resource, action, and
+ * context types; the first lets it infer `P` as the union of the element types.
+ */
+type PolicyList<Sub, Res, Act, Ctx, P> = ReadonlyArray<P> &
+  ReadonlyArray<Policy<Sub, Res, Act, Ctx, unknown>>;
+
+/**
+ * A value that is either a plain value or an Effect that produces it.
+ * `R` is the set of services the Effect requires (default `never`).
+ */
+export type Effectful<T, R = never> = T | Effect.Effect<T, never, R>;
 
 /**
  * A condition checks if access should be granted.
  */
-type Condition<Subject, Resource, Action, Context> = (args: {
+type Condition<Subject, Resource, Action, Context, R = never> = (args: {
   subject: Subject;
   resource: Resource;
   action: Action;
   context: Context;
-}) => Effectful<boolean>;
+}) => Effectful<boolean, R>;
 
 /**
  * Resolves whether a relationship exists between a subject and resource.
  */
-type RelationshipResolver<Subject, Resource> = (args: {
+type RelationshipResolver<Subject, Resource, R = never> = (args: {
   subject: Subject;
   resource: Resource;
   relationship: string;
-}) => Effectful<boolean>;
+}) => Effectful<boolean, R>;
 
-const isEffectValue = <T>(value: Effectful<T>): value is Effect.Effect<T> => Effect.isEffect(value);
+const isEffectValue = <T, R>(value: Effectful<T, R>): value is Effect.Effect<T, never, R> =>
+  Effect.isEffect(value);
 
-const resolve = <T>(value: Effectful<T>): Effect.Effect<T> =>
+const resolve = <T, R>(value: Effectful<T, R>): Effect.Effect<T, never, R> =>
   isEffectValue(value) ? value : Effect.succeed(value);
 
 // ---- makePolicy ----
@@ -165,17 +189,27 @@ const resolve = <T>(value: Effectful<T>): Effect.Effect<T> =>
  * Creates a custom policy from individual predicate functions.
  * All predicates are AND'd together. Omitted predicates default to true.
  */
-function makePolicy<Sub, Res, Act, Ctx>(
+function makePolicy<
+  Sub,
+  Res,
+  Act,
+  Ctx,
+  RSub = never,
+  RRes = never,
+  RAct = never,
+  RCtx = never,
+  RWhen = never,
+>(
   name: string,
   options: {
     intent?: PolicyIntent;
-    subject?: (sub: Sub) => Effectful<boolean>;
-    resource?: (res: Res) => Effectful<boolean>;
-    action?: (act: Act) => Effectful<boolean>;
-    context?: (ctx: Ctx) => Effectful<boolean>;
-    when?: Condition<Sub, Res, Act, Ctx>;
+    subject?: (sub: Sub) => Effectful<boolean, RSub>;
+    resource?: (res: Res) => Effectful<boolean, RRes>;
+    action?: (act: Act) => Effectful<boolean, RAct>;
+    context?: (ctx: Ctx) => Effectful<boolean, RCtx>;
+    when?: Condition<Sub, Res, Act, Ctx, RWhen>;
   } = {},
-): Policy<Sub, Res, Act, Ctx> {
+): Policy<Sub, Res, Act, Ctx, RSub | RRes | RAct | RCtx | RWhen> {
   const intent = options.intent ?? "allow";
   const {
     subject: subjectPred,
@@ -225,15 +259,31 @@ function makePolicy<Sub, Res, Act, Ctx>(
  *   Effect.catch((e) => Effect.succeed(e))
  * )
  * ```
+ *
+ * The returned Effect requires the union of the services the policies need.
  */
-function checkPermissions<Sub, Res, Act, Ctx>(
-  policies: ReadonlyArray<Policy<Sub, Res, Act, Ctx>>,
+function checkPermissions<
+  Sub,
+  Res,
+  Act,
+  Ctx,
+  P extends Policy<Sub, Res, Act, Ctx, unknown> = Policy<Sub, Res, Act, Ctx>,
+>(
+  policies: PolicyList<Sub, Res, Act, Ctx, P>,
 ): (args: {
   subject: Sub;
   resource: Res;
   action: Act;
   context: Ctx;
-}) => Effect.Effect<AccessGranted, AccessDenied | NoPoliciesError> {
+}) => Effect.Effect<AccessGranted, AccessDenied | NoPoliciesError, PolicyServices<P>>;
+function checkPermissions<Sub, Res, Act, Ctx, R>(
+  policies: ReadonlyArray<Policy<Sub, Res, Act, Ctx, R>>,
+): (args: {
+  subject: Sub;
+  resource: Res;
+  action: Act;
+  context: Ctx;
+}) => Effect.Effect<AccessGranted, AccessDenied | NoPoliciesError, R> {
   return ({ subject, resource, action, context }) => {
     if (!policies.length) {
       const reason = "No policies configured";
@@ -291,15 +341,15 @@ function checkPermissions<Sub, Res, Act, Ctx>(
 /**
  * Creates a Role-Based Access Control policy.
  */
-function buildRbacPolicy<Sub, Res, Act, Ctx, Role>({
+function buildRbacPolicy<Sub, Res, Act, Ctx, Role, RRequired = never, RUser = never>({
   requiredRolesResolver,
   userRolesResolver,
   name = "RbacPolicy",
 }: {
-  requiredRolesResolver: (res: Res, act: Act) => Effectful<readonly Role[]>;
-  userRolesResolver: (sub: Sub) => Effectful<readonly Role[]>;
+  requiredRolesResolver: (res: Res, act: Act) => Effectful<readonly Role[], RRequired>;
+  userRolesResolver: (sub: Sub) => Effectful<readonly Role[], RUser>;
   name?: string;
-}): Policy<Sub, Res, Act, Ctx> {
+}): Policy<Sub, Res, Act, Ctx, RRequired | RUser> {
   const evaluateAccess = Effect.fn(`${name}.evaluateAccess`)(function* ({
     subject,
     resource,
@@ -327,15 +377,15 @@ function buildRbacPolicy<Sub, Res, Act, Ctx, Role>({
 /**
  * Creates a Relationship-Based Access Control policy.
  */
-function buildRebacPolicy<Sub, Res, Act, Ctx>({
+function buildRebacPolicy<Sub, Res, Act, Ctx, R = never>({
   relationship,
   resolver,
   name = "RebacPolicy",
 }: {
   relationship: string;
-  resolver: RelationshipResolver<Sub, Res>;
+  resolver: RelationshipResolver<Sub, Res, R>;
   name?: string;
-}): Policy<Sub, Res, Act, Ctx> {
+}): Policy<Sub, Res, Act, Ctx, R> {
   const evaluateAccess = Effect.fn(`${name}.evaluateAccess`)(function* ({
     subject,
     resource,
@@ -375,10 +425,20 @@ const wrap = (name: string): string =>
  * everyPolicy("OwnerAndPrivate", [ownerPolicy, privatePolicy])
  * ```
  */
-function everyPolicy<Sub, Res, Act, Ctx>(
-  nameOrPolicies: string | Policy<Sub, Res, Act, Ctx>[],
-  maybePolicies?: Policy<Sub, Res, Act, Ctx>[],
-): Policy<Sub, Res, Act, Ctx> {
+function everyPolicy<
+  Sub,
+  Res,
+  Act,
+  Ctx,
+  P extends Policy<Sub, Res, Act, Ctx, unknown> = Policy<Sub, Res, Act, Ctx>,
+>(
+  nameOrPolicies: string | PolicyList<Sub, Res, Act, Ctx, P>,
+  maybePolicies?: PolicyList<Sub, Res, Act, Ctx, P>,
+): Policy<Sub, Res, Act, Ctx, PolicyServices<P>>;
+function everyPolicy<Sub, Res, Act, Ctx, R>(
+  nameOrPolicies: string | ReadonlyArray<Policy<Sub, Res, Act, Ctx, R>>,
+  maybePolicies?: ReadonlyArray<Policy<Sub, Res, Act, Ctx, R>>,
+): Policy<Sub, Res, Act, Ctx, R> {
   const policies = typeof nameOrPolicies === "string" ? (maybePolicies ?? []) : nameOrPolicies;
 
   if (!policies.length) {
@@ -432,10 +492,20 @@ function everyPolicy<Sub, Res, Act, Ctx>(
  * anyPolicy("OwnerOrAdmin", [ownerPolicy, adminPolicy])
  * ```
  */
-function anyPolicy<Sub, Res, Act, Ctx>(
-  nameOrPolicies: string | Policy<Sub, Res, Act, Ctx>[],
-  maybePolicies?: Policy<Sub, Res, Act, Ctx>[],
-): Policy<Sub, Res, Act, Ctx> {
+function anyPolicy<
+  Sub,
+  Res,
+  Act,
+  Ctx,
+  P extends Policy<Sub, Res, Act, Ctx, unknown> = Policy<Sub, Res, Act, Ctx>,
+>(
+  nameOrPolicies: string | PolicyList<Sub, Res, Act, Ctx, P>,
+  maybePolicies?: PolicyList<Sub, Res, Act, Ctx, P>,
+): Policy<Sub, Res, Act, Ctx, PolicyServices<P>>;
+function anyPolicy<Sub, Res, Act, Ctx, R>(
+  nameOrPolicies: string | ReadonlyArray<Policy<Sub, Res, Act, Ctx, R>>,
+  maybePolicies?: ReadonlyArray<Policy<Sub, Res, Act, Ctx, R>>,
+): Policy<Sub, Res, Act, Ctx, R> {
   const policies = typeof nameOrPolicies === "string" ? (maybePolicies ?? []) : nameOrPolicies;
 
   if (!policies.length) {
@@ -489,10 +559,10 @@ function anyPolicy<Sub, Res, Act, Ctx>(
  * invertPolicy("NotPublic", publicPolicy)
  * ```
  */
-function invertPolicy<Sub, Res, Act, Ctx>(
-  nameOrPolicy: string | Policy<Sub, Res, Act, Ctx>,
-  maybePolicy?: Policy<Sub, Res, Act, Ctx>,
-): Policy<Sub, Res, Act, Ctx> {
+function invertPolicy<Sub, Res, Act, Ctx, R = never>(
+  nameOrPolicy: string | Policy<Sub, Res, Act, Ctx, R>,
+  maybePolicy?: Policy<Sub, Res, Act, Ctx, R>,
+): Policy<Sub, Res, Act, Ctx, R> {
   const name = typeof nameOrPolicy === "string" ? nameOrPolicy : `!${wrap(nameOrPolicy.name)}`;
   const policy = typeof nameOrPolicy === "string" ? maybePolicy : nameOrPolicy;
   if (policy === undefined) {
@@ -520,14 +590,18 @@ function invertPolicy<Sub, Res, Act, Ctx>(
 // ---- combinePolicy ----
 
 interface Combinators<Sub, Res, Act, Ctx> {
-  and: (...policies: Policy<Sub, Res, Act, Ctx>[]) => Policy<Sub, Res, Act, Ctx>;
-  or: (...policies: Policy<Sub, Res, Act, Ctx>[]) => Policy<Sub, Res, Act, Ctx>;
-  not: (policy: Policy<Sub, Res, Act, Ctx>) => Policy<Sub, Res, Act, Ctx>;
+  and: <P extends Policy<Sub, Res, Act, Ctx, unknown>>(
+    ...policies: PolicyList<Sub, Res, Act, Ctx, P>
+  ) => Policy<Sub, Res, Act, Ctx, PolicyServices<P>>;
+  or: <P extends Policy<Sub, Res, Act, Ctx, unknown>>(
+    ...policies: PolicyList<Sub, Res, Act, Ctx, P>
+  ) => Policy<Sub, Res, Act, Ctx, PolicyServices<P>>;
+  not: <R>(policy: Policy<Sub, Res, Act, Ctx, R>) => Policy<Sub, Res, Act, Ctx, R>;
 }
 
-export type CombineFn<Sub, Res, Act, Ctx> = (
+export type CombineFn<Sub, Res, Act, Ctx, R = never> = (
   combinators: Combinators<Sub, Res, Act, Ctx>,
-) => Policy<Sub, Res, Act, Ctx>;
+) => Policy<Sub, Res, Act, Ctx, R>;
 
 /**
  * Compose policies using `and`, `or`, and `not` combinators in a single expression.
@@ -538,10 +612,10 @@ export type CombineFn<Sub, Res, Act, Ctx> = (
  * combinePolicy("CustomName", (and, or, not) => and(policy1, not(policy2)))
  * ```
  */
-function combinePolicy<Sub, Res, Act, Ctx>(
-  nameOrFn: string | CombineFn<Sub, Res, Act, Ctx>,
-  maybeFn?: CombineFn<Sub, Res, Act, Ctx>,
-): Policy<Sub, Res, Act, Ctx> {
+function combinePolicy<Sub, Res, Act, Ctx, R = never>(
+  nameOrFn: string | CombineFn<Sub, Res, Act, Ctx, R>,
+  maybeFn?: CombineFn<Sub, Res, Act, Ctx, R>,
+): Policy<Sub, Res, Act, Ctx, R> {
   const name = typeof nameOrFn === "string" ? nameOrFn : undefined;
   const fn = typeof nameOrFn === "string" ? maybeFn : nameOrFn;
   if (fn === undefined) {
@@ -549,9 +623,9 @@ function combinePolicy<Sub, Res, Act, Ctx>(
   }
 
   const combinators: Combinators<Sub, Res, Act, Ctx> = {
-    and: (...policies) => everyPolicy<Sub, Res, Act, Ctx>(policies),
-    or: (...policies) => anyPolicy<Sub, Res, Act, Ctx>(policies),
-    not: (policy) => invertPolicy<Sub, Res, Act, Ctx>(policy),
+    and: (...policies) => everyPolicy(policies),
+    or: (...policies) => anyPolicy(policies),
+    not: (policy) => invertPolicy(policy),
   };
 
   const result = fn(combinators);
@@ -564,13 +638,16 @@ function combinePolicy<Sub, Res, Act, Ctx>(
 
 // ---- Policy Factory ----
 
-type ActionOption<Act> = Act | ReadonlyArray<Act> | ((act: Act) => Effectful<boolean>);
+type ActionOption<Act, R = never> =
+  | Act
+  | ReadonlyArray<Act>
+  | ((act: Act) => Effectful<boolean, R>);
 
-const isActionPredicate = <Act>(
-  action: ActionOption<Act>,
-): action is (act: Act) => Effectful<boolean> => typeof action === "function";
+const isActionPredicate = <Act, R>(
+  action: ActionOption<Act, R>,
+): action is (act: Act) => Effectful<boolean, R> => typeof action === "function";
 
-const isActionList = <Act>(action: ActionOption<Act>): action is ReadonlyArray<Act> =>
+const isActionList = <Act, R>(action: ActionOption<Act, R>): action is ReadonlyArray<Act> =>
   Array.isArray(action);
 
 /**
@@ -609,23 +686,23 @@ function policyFactory<
   type Act = Schema.Schema.Type<ActionSchema>;
   type Ctx = Schema.Schema.Type<ContextSchema>;
 
-  function define(
+  function define<RSub = never, RRes = never, RAct = never, RCtx = never, RWhen = never>(
     name: string,
     options: {
       intent?: PolicyIntent;
-      subject?: (sub: Sub) => Effectful<boolean>;
-      resource?: (res: Res) => Effectful<boolean>;
-      action?: ActionOption<Act>;
-      context?: (ctx: Ctx) => Effectful<boolean>;
+      subject?: (sub: Sub) => Effectful<boolean, RSub>;
+      resource?: (res: Res) => Effectful<boolean, RRes>;
+      action?: ActionOption<Act, RAct>;
+      context?: (ctx: Ctx) => Effectful<boolean, RCtx>;
       when?: (args: {
         subject: Sub;
         resource: Res;
         action: Act;
         context: Ctx;
-      }) => Effectful<boolean>;
+      }) => Effectful<boolean, RWhen>;
     } = {},
-  ): Policy<Sub, Res, Act, Ctx> {
-    let actionPred: ((act: Act) => Effectful<boolean>) | undefined;
+  ): Policy<Sub, Res, Act, Ctx, RSub | RRes | RAct | RCtx | RWhen> {
+    let actionPred: ((act: Act) => Effectful<boolean, RAct>) | undefined;
 
     if (options.action !== undefined) {
       const action = options.action;
@@ -638,7 +715,9 @@ function policyFactory<
       }
     }
 
-    const policyOptions: Parameters<typeof makePolicy<Sub, Res, Act, Ctx>>[1] = {};
+    const policyOptions: Parameters<
+      typeof makePolicy<Sub, Res, Act, Ctx, RSub, RRes, RAct, RCtx, RWhen>
+    >[1] = {};
     if (options.intent !== undefined) policyOptions.intent = options.intent;
     if (options.subject !== undefined) policyOptions.subject = options.subject;
     if (options.resource !== undefined) policyOptions.resource = options.resource;
@@ -646,43 +725,43 @@ function policyFactory<
     if (options.context !== undefined) policyOptions.context = options.context;
     if (options.when !== undefined) policyOptions.when = options.when;
 
-    return makePolicy<Sub, Res, Act, Ctx>(name, policyOptions);
+    return makePolicy<Sub, Res, Act, Ctx, RSub, RRes, RAct, RCtx, RWhen>(name, policyOptions);
   }
 
-  function rbac<Role>(
+  function rbac<Role, R = never>(
     name: string,
     options: {
       roles: { [K in Act & string]: ReadonlyArray<Role> };
-      userRoles: (sub: Sub) => Effectful<readonly Role[]>;
+      userRoles: (sub: Sub) => Effectful<readonly Role[], R>;
     },
-  ): Policy<Sub, Res, Act, Ctx> {
+  ): Policy<Sub, Res, Act, Ctx, R> {
     const roleMap: Readonly<Record<string, ReadonlyArray<Role>>> = options.roles;
-    return buildRbacPolicy<Sub, Res, Act, Ctx, Role>({
+    return buildRbacPolicy<Sub, Res, Act, Ctx, Role, never, R>({
       name,
       requiredRolesResolver: (_res: Res, act: Act) => roleMap[String(act)] ?? [],
       userRolesResolver: options.userRoles,
     });
   }
 
-  function rebac(
+  function rebac<R = never>(
     name: string,
     options: {
       relationship: string;
-      resolver: (args: { subject: Sub; resource: Res }) => Effectful<boolean>;
+      resolver: (args: { subject: Sub; resource: Res }) => Effectful<boolean, R>;
     },
-  ): Policy<Sub, Res, Act, Ctx> {
-    return buildRebacPolicy<Sub, Res, Act, Ctx>({
+  ): Policy<Sub, Res, Act, Ctx, R> {
+    return buildRebacPolicy<Sub, Res, Act, Ctx, R>({
       name,
       relationship: options.relationship,
       resolver: ({ subject, resource }) => options.resolver({ subject, resource }),
     });
   }
 
-  function combine(
-    nameOrFn: string | CombineFn<Sub, Res, Act, Ctx>,
-    maybeFn?: CombineFn<Sub, Res, Act, Ctx>,
-  ): Policy<Sub, Res, Act, Ctx> {
-    return combinePolicy<Sub, Res, Act, Ctx>(nameOrFn, maybeFn);
+  function combine<R = never>(
+    nameOrFn: string | CombineFn<Sub, Res, Act, Ctx, R>,
+    maybeFn?: CombineFn<Sub, Res, Act, Ctx, R>,
+  ): Policy<Sub, Res, Act, Ctx, R> {
+    return combinePolicy<Sub, Res, Act, Ctx, R>(nameOrFn, maybeFn);
   }
 
   return Object.assign(define, { rbac, rebac, combine });
@@ -706,5 +785,7 @@ export {
   NoPoliciesError,
   type Policy,
   policyFactory,
+  type PolicyList,
+  type PolicyServices,
   type PolicyEvalResult,
 };
